@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\CoinFlip\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA90CE59-5AD0-4C0A-89E4-0FF08BCFB9F7}|SemesterTest2\\CoinFlip.csproj|c:\\users\\cash\\onedrive\\documents\\computer science\\csis2614\\code\\coinflip\\semestertest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA90CE59-5AD0-4C0A-89E4-0FF08BCFB9F7}|SemesterTest2\\CoinFlip.csproj|solutionrelative:semestertest2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\CoinFlip\\SemesterTest2\\Program.cs",
+              "RelativeDocumentMoniker": "SemesterTest2\\Program.cs",
+              "ToolTip": "C:\\Users\\CASH\\OneDrive\\Documents\\Computer Science\\CSIS2614\\Code\\CoinFlip\\SemesterTest2\\Program.cs",
+              "RelativeToolTip": "SemesterTest2\\Program.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T16:24:04.722Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

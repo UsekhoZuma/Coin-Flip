@@ -1,0 +1,8 @@
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\bin\Debug\SemesterTest2.exe.config
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\bin\Debug\SemesterTest2.exe
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\bin\Debug\SemesterTest2.pdb
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\obj\Debug\CoinFlip.csproj.AssemblyReference.cache
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\obj\Debug\SemesterTest2.exe.config
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\obj\Debug\CoinFlip.csproj.CoreCompileInputs.cache
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\obj\Debug\SemesterTest2.exe
+C:\Users\CASH\OneDrive\Documents\Computer Science\CSIS2614\Code\SemesterTest2\SemesterTest2\obj\Debug\SemesterTest2.pdb

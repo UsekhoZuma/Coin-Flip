@@ -1,0 +1,7 @@
+T:\SemesterTest2\SemesterTest2\bin\Debug\SemesterTest2.exe.config
+T:\SemesterTest2\SemesterTest2\bin\Debug\SemesterTest2.exe
+T:\SemesterTest2\SemesterTest2\bin\Debug\SemesterTest2.pdb
+T:\SemesterTest2\SemesterTest2\obj\Debug\SemesterTest2.csprojAssemblyReference.cache
+T:\SemesterTest2\SemesterTest2\obj\Debug\SemesterTest2.csproj.CoreCompileInputs.cache
+T:\SemesterTest2\SemesterTest2\obj\Debug\SemesterTest2.exe
+T:\SemesterTest2\SemesterTest2\obj\Debug\SemesterTest2.pdb
